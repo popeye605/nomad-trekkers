@@ -1,0 +1,6 @@
+import { ArrowUpRight } from 'lucide-react'
+import nomadLogo from '../nomad logo.png'
+
+export default function Footer() {
+  return <footer className="site-footer"><div className="section-wrap footer-main"><div className="footer-brand"><a href="#home"><span className="footer-compass"><img src={nomadLogo} alt="" /></span><span>NOMAD <small>TREKKERS</small></span></a><p>Thoughtful travel, rooted in Islamabad.<br />Made for the places that stay with you.</p><span className="footer-est">INDEPENDENT SINCE 2023</span></div><div className="footer-column"><span className="footer-label">EXPLORE</span><a href="#services">Experiences</a><a href="#packages">Featured escapes</a><a href="#journey">How we travel</a><a href="#faq">Good to know</a></div><div className="footer-column"><span className="footer-label">SAY HELLO</span><span>Islamabad, Pakistan</span><a href="tel:+923356321123">0335 6321123</a><a href="https://wa.me/923356321123" target="_blank" rel="noreferrer">WhatsApp us <ArrowUpRight size={13} /></a><a href="tel:+923101009162">0310 1009162</a></div><a className="footer-up" href="#home" aria-label="Back to top"><ArrowUpRight size={19} /></a></div><div className="footer-bottom section-wrap"><span>© {new Date().getFullYear()} Nomad Trekkers</span><span>ISLAMABAD · PAKISTAN</span><span>MAKE THE MOST OF THE WAY THERE.</span></div></footer>
+}
